@@ -39,16 +39,32 @@ void count_multiples() {
     (void)count;
 }
 
+void small_factorial() {
+    int result = 1;
+    for (int i = 1; i <= 6; ++i) result *= i;
+    (void)result;
+}
+
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
 extern "C" int verdant_compass();
-extern "C" void swift_fjord();
-extern "C" void clever_cove();
+extern "C" void cedar_thicket();
+extern "C" void misty_hollow();
+extern "C" void hidden_boulder();
 
 int main() {
     digit_product();
     count_bits();
     greatest_divisor();
     count_multiples();
-    swift_fjord();
-    clever_cove();
+    small_factorial();
+    midpoint_value();
+    cedar_thicket();
+    misty_hollow();
+    hidden_boulder();
     return verdant_compass();
 }
